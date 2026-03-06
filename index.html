@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Pudim - Modernizado</title>
+    <style>
+        :root {
+            --creme: #fdfbf7;
+            --caramelo-claro: #d4a373;
+            --caramelo-escuro: #bc6c25;
+            --texto: #4a3b32;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--creme);
+            color: var(--texto);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            background-color: var(--caramelo-escuro);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        main {
+            flex: 1;
+            max-width: 800px;
+            margin: -2rem auto 2rem;
+            padding: 2rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .hero-image {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 4px solid var(--creme);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .hero-image img:hover {
+            transform: scale(1.02);
+        }
+
+        .hero-image a {
+            display: block;
+            margin-top: 1rem;
+            color: var(--caramelo-escuro);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero-image a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--caramelo-escuro);
+            border-bottom: 2px solid var(--creme);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .social-share {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            display: inline-block;
+            transition: filter 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px);
+        }
+
+        .btn-wpp { background-color: #25D366; }
+        .btn-tw { background-color: #1DA1F2; }
+        .btn-fb { background-color: #1877F2; }
+
+        footer {
+            background-color: var(--texto);
+            color: var(--creme);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--caramelo-claro);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            main { margin: 0; border-radius: 0; box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>O Pudim</h1>
+        <p>A lenda da internet, agora de cara nova.</p>
+    </header>
+
+    <main>
+        <div class="hero-image">
+            <img src="http://pudim.com.br/pudim.jpg" alt="A imagem clássica do Pudim">
+            <a href="mailto:pudim@pudim.com.br">pudim@pudim.com.br</a>
+        </div>
+
+        <section class="historia">
+            <h2>A História do Pudim.com.br</h2>
+            <p>O site original <strong>pudim.com.br</strong> foi criado em 2000. Durante décadas, ele exibiu apenas uma única imagem de um pudim caseiro e um endereço de e-mail. Tornou-se um ícone da internet brasileira por sua simplicidade extrema e durabilidade, resistindo às drásticas mudanças na web ao longo dos anos.</p>
+        </section>
+
+        <section class="curiosidades">
+            <h2>Curiosidades sobre o Doce</h2>
+            <ul>
+                <li><strong>Origem Portuguesa:</strong> O pudim tem suas raízes na doçaria conventual portuguesa, criado por monges que usavam gemas de ovo (já que as claras eram usadas para engomar roupas).</li>
+                <li><strong>O Toque Brasileiro:</strong> A versão brasileira substituiu o açúcar tradicional da receita original pelo leite condensado, tornando-o mais cremoso e denso.</li>
+                <li><strong>Com ou sem furinhos?</strong> O grande debate culinário! Pudins assados em temperaturas mais altas e que fervem no banho-maria ganham furinhos. Assados lentamente, ficam completamente lisos.</li>
+            </ul>
+        </section>
+
+        <section class="compartilhar">
+            <h2>Compartilhe a Lenda</h2>
+            <div class="social-share">
+                <a href="https://api.whatsapp.com/send?text=Olha%20a%20nova%20versão%20do%20clássico%20Pudim!%20" target="_blank" class="btn btn-wpp">WhatsApp</a>
+                <a href="https://twitter.com/intent/tweet?text=O%20clássico%20pudim.com.br%20ganhou%20uma%20versão%20modernizada!&url=" target="_blank" class="btn btn-tw">Twitter / X</a>
+                <a href="https://www.facebook.com/sharer/sharer.php?u=" target="_blank" class="btn btn-fb">Facebook</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido como projeto de modernização. Imagem original de <a href="http://pudim.com.br" target="_blank">pudim.com.br</a>.</p>
+        <p>Recriado por Matheus Ferreira.</p>
+    </footer>
+
+</body>
+</html>
